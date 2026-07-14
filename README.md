@@ -1,8 +1,6 @@
 # 🏥 Hospital Length of Stay Prediction
 
-## Machine Learning Classification Project
-
-Predicting patient hospitalization duration categories using machine learning techniques.
+Machine Learning Classification Project for Predicting Hospital Length of Stay Categories using Healthcare Data.
 
 ---
 
@@ -251,25 +249,27 @@ The XGBoost model was analyzed to understand the most influential features affec
 ---
 
 ## 📁 Project Structure
+
+```text
 Hospital_LOS_Prediction/
 
-│
 ├── data/
-│ └── hospital_data.csv
-│
+├── processed/
+├── docs/
 ├── models/
-│ ├── xgboost_model.pkl
-│ ├── preprocessor.pkl
-│ └── label_encoder.pkl
+│   ├── xgboost_model.pkl
+│   ├── preprocessor.pkl
+│   └── label_encoder.pkl
 │
-├── notebooks/
-│ └── Hospital_LOS_Prediction.ipynb
+├── Notebooks/
+│   └── Hospital_LOS_Prediction_ML_Project.ipynb
+│
+├── outputs/
 │
 ├── README.md
-│
 ├── requirements.txt
-│
 └── .gitignore
+```
 
 ---
 
@@ -278,7 +278,7 @@ Hospital_LOS_Prediction/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-link>
+git clone <https://github.com/7ossamelnagarpro/Hospital_LOS_Prediction.git>
 
 python -m venv .venv
 
@@ -290,59 +290,6 @@ pip install -r requirements.txt
 
 notebooks/Hospital_LOS_Prediction.ipynb
 
-
----
-
-## 2) Future Improvements
-
-أضف:
-
-```markdown
----
-
-## 🔮 Future Improvements
-
-Possible improvements for this project include:
-
-### Model Improvements
-
-- Hyperparameter optimization using:
-    - Grid Search
-    - Random Search
-    - Bayesian Optimization
-
-- Testing additional algorithms:
-    - LightGBM
-    - CatBoost
-    - Neural Networks
-
-
-### Handling Class Imbalance
-
-Future experiments could include:
-
-- SMOTE
-- Advanced resampling techniques
-- Class-specific optimization
-
-
-### Deployment
-
-The model can be extended into an application using:
-
-- Streamlit dashboard
-- FastAPI API
-- Cloud deployment
-
-
-### Explainable AI
-
-Additional interpretability techniques can be added:
-
-- SHAP values
-- Partial Dependence Plots
-
----
 
 ## 👤 Author
 
@@ -361,8 +308,7 @@ Skills:
 
 Connect with me:
 
-- LinkedIn: <your-linkedin>
-- GitHub: <your-github>
+- LinkedIn: <https://www.linkedin.com/in/h-elnagar/>
 
 Hospital_LOS_Prediction
 
